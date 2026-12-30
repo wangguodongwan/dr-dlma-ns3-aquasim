@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  pull_request:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # ---------- Ubuntu ----------
+      - name: Install dependencies (Ubuntu)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get -y install \
+            gcc g++ cmake ninja-build python3 \
+            libxml2-dev libgsl-dev ccache
+
+      # ---------- macOS ----------
+      - name: Install dependencies (macOS)
+        if: runner.os == 'macOS'
+        run: |
+          brew install cmake ninja ccache libxml2 gsl
+
+      # ---------- Configure ----------
+      - name: Configure
+        run: |
+          ./ns3 configure \
+            --enable-examples \
+            --enable-asserts \
+            --enable-werror \
+            -G"Ninja"
+
+      # ---------- Build ----------
+      - name: Build
+        run: |
+          ./ns3 build

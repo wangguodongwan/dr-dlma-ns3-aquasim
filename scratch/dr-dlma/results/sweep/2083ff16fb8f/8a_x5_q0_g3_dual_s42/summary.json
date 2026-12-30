@@ -1,0 +1,205 @@
+{
+  "scenario": "fig8a",
+  "used": 5,
+  "aloha_q": 0.0,
+  "delay_group": 3,
+  "channel_mode": "dual",
+  "slots": 50000,
+  "seed": 42,
+  "no_trace": true,
+  "range_m": 22000,
+  "version": "2083ff16fb8ff42a6a681073916946a23dfbc4f15134b7a79432b22538ba8811",
+  "delays": [
+    5,
+    5,
+    6
+  ],
+  "topology": [
+    {
+      "role": "dr",
+      "xyz": [
+        7500,
+        0,
+        0
+      ],
+      "active": true,
+      "frame_len": 10,
+      "x_slots": 0,
+      "offset": 0,
+      "slot_mask": 0,
+      "q": 0.1
+    },
+    {
+      "role": "tdma",
+      "xyz": [
+        -7500,
+        0,
+        0
+      ],
+      "active": true,
+      "frame_len": 10,
+      "x_slots": 3,
+      "offset": 8,
+      "slot_mask": 0,
+      "q": 0.1
+    },
+    {
+      "role": "tdma",
+      "xyz": [
+        0,
+        0,
+        -9000
+      ],
+      "active": true,
+      "frame_len": 10,
+      "x_slots": 2,
+      "offset": 3,
+      "slot_mask": 0,
+      "q": 0.1
+    }
+  ],
+  "node_stats": [
+    {
+      "id": 0,
+      "role": "ap",
+      "tx": 44895,
+      "rx": 44895,
+      "energy_j": 180925.61435000165,
+      "sinr_db": 22.329222897887142,
+      "delay_s": null,
+      "throughput": null
+    },
+    {
+      "id": 1,
+      "role": "dr",
+      "tx": 29700,
+      "rx": 44892,
+      "energy_j": 120056.78020003726,
+      "sinr_db": 22.854000000021948,
+      "delay_s": 5.0,
+      "throughput": 0.4995
+    },
+    {
+      "id": 2,
+      "role": "tdma",
+      "tx": 15000,
+      "rx": 44892,
+      "energy_j": 61262.66019994663,
+      "sinr_db": 22.854000000021948,
+      "delay_s": 5.0,
+      "throughput": 0.2
+    },
+    {
+      "id": 3,
+      "role": "tdma",
+      "tx": 10000,
+      "rx": 44891,
+      "energy_j": 41264.64084996857,
+      "sinr_db": 20.457999999990424,
+      "delay_s": 6.0,
+      "throughput": 0.1995
+    }
+  ],
+  "name": "fig8a_x5_q0_dual_s42_n50000_g3_compact",
+  "window": 2000,
+  "theory": 1.0,
+  "pre_roll": 8,
+  "lag": 10,
+  "throughput": {
+    "dr": 0.4995,
+    "tdma": 0.3995,
+    "aloha": 0.0,
+    "total": 0.899
+  },
+  "all_slots": {
+    "dr": 0.49592,
+    "tdma": 0.40198,
+    "aloha": 0.0,
+    "total": 0.8979
+  },
+  "last_10000": {
+    "dr": 0.4997,
+    "tdma": 0.3997,
+    "aloha": 0.0,
+    "total": 0.8994
+  },
+  "updates": 6082,
+  "events": [
+    {
+      "slot": 4282,
+      "event": "pause",
+      "average": 0.9505,
+      "epsilon": 0.001,
+      "updates": 4082
+    },
+    {
+      "slot": 5840,
+      "event": "resume",
+      "average": 0.9025,
+      "epsilon": 0.1,
+      "updates": 4082
+    },
+    {
+      "slot": 7840,
+      "event": "pause",
+      "average": 0.8615,
+      "epsilon": 0.001,
+      "updates": 6082
+    }
+  ],
+  "loss": 0.011820577085018158,
+  "config": {
+    "history": 30,
+    "width": 64,
+    "gamma": 0.95,
+    "batch": 32,
+    "capacity": 500,
+    "target": 200,
+    "warmup": 201,
+    "eps_start": 0.1,
+    "eps_min": 0.001,
+    "decay": 0.996,
+    "lr": 0.01,
+    "rms_alpha": 0.9,
+    "rms_eps": 1e-07,
+    "window": 2000,
+    "threshold": 0.05,
+    "retrain_eps": 0.1,
+    "input_size": 60,
+    "hidden_layers": 6,
+    "residual_blocks": 2,
+    "activation": "relu",
+    "init": "xavier_normal",
+    "optimizer": "RMSprop",
+    "actions": 2
+  },
+  "roles": [
+    "dr",
+    "tdma",
+    "tdma"
+  ],
+  "dr_blocked_aligned": 0,
+  "ap_mean_sinr_db": 22.329222897872807,
+  "dr_mean_sinr_db": 22.853999999999992,
+  "seconds": 30.765185484999165,
+  "physics": {
+    "phy_tx": 99595,
+    "phy_rx": 179570,
+    "collisions": 9802,
+    "ap_collisions": 9802,
+    "sinr_drops": 0,
+    "ap_sinr_drops": 0,
+    "data_tx": 54700,
+    "ap_data_rx": 44895,
+    "ack_tx": 44895,
+    "ack_rx": 134675,
+    "energy_j": 403509.6955999541,
+    "ap_overlap_slots": 4901,
+    "collision_rate": 0.051760555942800414,
+    "ap_collision_rate": 0.17920544088341225
+  },
+  "torch_version": "2.5.1+cpu",
+  "numpy_version": "1.26.4",
+  "trace_sha256": null,
+  "policy_sha256": "03a29ce3f13d20d86a5dc8d45a925ff3a1895de81d52e06b3ddf9cf815d9836e"
+}

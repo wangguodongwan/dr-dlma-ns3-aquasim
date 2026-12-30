@@ -1,0 +1,150 @@
+ BELLHOP/BELLHOP3D
+
+ BELLHOP- Munk profile, coherent                                                 
+ frequency =   25.00     Hz
+
+ Dummy parameter NMedia =            1
+
+     Spline approximation to SSP
+     Attenuation units: dB/wavelength
+     VACUUM
+
+ Depth =    5000.00 m
+
+ Sound speed profile:
+   z (m)     alphaR (m/s)   betaR  rho (g/cm^3)  alphaI     betaI
+
+      0.00      1548.52      0.00     1.21       0.5000    0.0000
+    200.00      1530.29      0.00     1.21       0.5000    0.0000
+    250.00      1526.69      0.00     1.21       0.5000    0.0000
+    400.00      1517.78      0.00     1.21       0.5000    0.0000
+    600.00      1509.49      0.00     1.21       0.5000    0.0000
+    800.00      1504.30      0.00     1.21       0.5000    0.0000
+   1000.00      1501.38      0.00     1.21       0.5000    0.0000
+   1200.00      1500.14      0.00     1.21       0.5000    0.0000
+   1400.00      1500.12      0.00     1.21       0.5000    0.0000
+   1600.00      1501.02      0.00     1.21       0.5000    0.0000
+   1800.00      1502.57      0.00     1.21       0.5000    0.0000
+   2000.00      1504.62      0.00     1.21       0.5000    0.0000
+   2200.00      1507.02      0.00     1.21       0.5000    0.0000
+   2400.00      1509.69      0.00     1.21       0.5000    0.0000
+   2600.00      1512.55      0.00     1.21       0.5000    0.0000
+   2800.00      1515.56      0.00     1.21       0.5000    0.0000
+   3000.00      1518.67      0.00     1.21       0.5000    0.0000
+   3200.00      1521.85      0.00     1.21       0.5000    0.0000
+   3400.00      1525.10      0.00     1.21       0.5000    0.0000
+   3600.00      1528.38      0.00     1.21       0.5000    0.0000
+   3800.00      1531.70      0.00     1.21       0.5000    0.0000
+   4000.00      1535.04      0.00     1.21       0.5000    0.0000
+   4200.00      1538.39      0.00     1.21       0.5000    0.0000
+   4400.00      1541.76      0.00     1.21       0.5000    0.0000
+   4600.00      1545.14      0.00     1.21       0.5000    0.0000
+   4800.00      1548.52      0.00     1.21       0.5000    0.0000
+   5000.00      1551.91      0.00     1.21       0.5000    0.0000
+
+                                 ( RMS roughness =   0.00     )
+     ACOUSTO-ELASTIC half-space
+   5000.00      1810.00      0.00     1.81       0.8000    0.0000
+
+ __________________________________________________________________________
+
+ Number of Source   depths, Sz =            1
+ Source   depths, Sz (m)
+   4399.00    
+
+
+ __________________________________________________________________________
+
+ Number of Receiver depths, Rz =            1
+ Receiver depths, Rz (m)
+   3371.00    
+
+
+ __________________________________________________________________________
+
+ Number of Receiver ranges, Rr =            1
+ Receiver ranges, Rr (km)
+  0.578623    
+
+
+ Coherent TL calculation
+ Geometric hat beams in Cartesian coordinates
+ Point source (cylindrical coordinates)
+ Rectilinear receiver grid: Receivers at Rr( : ) x Rz( : )
+ __________________________________________________________________________
+
+ Number of beams in elevation   =          300
+ Beam take-off angles (degrees)
+  -89.0000      -88.4047      -87.8094      -87.2140      -86.6187    
+  -86.0234      -85.4281      -84.8328      -84.2375      -83.6421    
+          ... 
+   89.0000    
+
+ __________________________________________________________________________
+
+
+ Step length,       deltas =   10.00     m
+
+ Maximum ray depth, Box%z  =   5500.     m
+ Maximum ray range, Box%r  =   110.0    km
+ No beam shift in effect
+
+
+Tracing beam       1    -89.00
+
+ Geometric hat beams                     
+ halfwidth  =    1889.2783763035086     
+ epsilonOpt =                (0.0000000000000000,280337882.83810091)
+ EpsMult    =    1.0000000000000000     
+
+Tracing beam       7    -85.43
+Tracing beam      13    -81.86
+Tracing beam      19    -78.28
+Tracing beam      25    -74.71
+Tracing beam      31    -71.14
+Tracing beam      37    -67.57
+Tracing beam      43    -64.00
+Tracing beam      49    -60.42
+Tracing beam      55    -56.85
+Tracing beam      61    -53.28
+Tracing beam      67    -49.71
+Tracing beam      73    -46.14
+Tracing beam      79    -42.57
+Tracing beam      85    -38.99
+Tracing beam      91    -35.42
+Tracing beam      97    -31.85
+Tracing beam     103    -28.28
+Tracing beam     109    -24.71
+Tracing beam     115    -21.13
+Tracing beam     121    -17.56
+Tracing beam     127    -13.99
+Tracing beam     133    -10.42
+Tracing beam     139     -6.85
+Tracing beam     145     -3.27
+Tracing beam     151      0.30
+Tracing beam     157      3.87
+Tracing beam     163      7.44
+Tracing beam     169     11.01
+Tracing beam     175     14.59
+Tracing beam     181     18.16
+Tracing beam     187     21.73
+Tracing beam     193     25.30
+Tracing beam     199     28.87
+Tracing beam     205     32.44
+Tracing beam     211     36.02
+Tracing beam     217     39.59
+Tracing beam     223     43.16
+Tracing beam     229     46.73
+Tracing beam     235     50.30
+Tracing beam     241     53.88
+Tracing beam     247     57.45
+Tracing beam     253     61.02
+Tracing beam     259     64.59
+Tracing beam     265     68.16
+Tracing beam     271     71.74
+Tracing beam     277     75.31
+Tracing beam     283     78.88
+Tracing beam     289     82.45
+Tracing beam     295     86.02
+
+ CPU Time =       0.311    s

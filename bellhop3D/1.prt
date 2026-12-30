@@ -1,0 +1,351 @@
+ BELLHOP/BELLHOP3D
+
+ BELLHOP3D- Taiwan (3D run)                                                      
+ frequency =   9.000     Hz
+
+ Dummy parameter NMedia =            1
+
+     Hexahedral approximation to SSP
+     Attenuation units: dB/wavelength
+     VACUUM
+
+ Depth =    5500.00 m
+
+ Sound speed profile:
+   z (m)     alphaR (m/s)   betaR  rho (g/cm^3)  alphaI     betaI
+
+      0.00      1500.00      0.00     1.00       0.0000    0.0000
+     10.00      1500.00      0.00     1.00       0.0000    0.0000
+     20.00      1500.00      0.00     1.00       0.0000    0.0000
+     30.00      1500.00      0.00     1.00       0.0000    0.0000
+     50.00      1500.00      0.00     1.00       0.0000    0.0000
+     75.00      1500.00      0.00     1.00       0.0000    0.0000
+    100.00      1500.00      0.00     1.00       0.0000    0.0000
+    125.00      1500.00      0.00     1.00       0.0000    0.0000
+    150.00      1500.00      0.00     1.00       0.0000    0.0000
+    200.00      1500.00      0.00     1.00       0.0000    0.0000
+    250.00      1500.00      0.00     1.00       0.0000    0.0000
+    300.00      1500.00      0.00     1.00       0.0000    0.0000
+    400.00      1500.00      0.00     1.00       0.0000    0.0000
+    500.00      1500.00      0.00     1.00       0.0000    0.0000
+    600.00      1500.00      0.00     1.00       0.0000    0.0000
+    700.00      1500.00      0.00     1.00       0.0000    0.0000
+    800.00      1500.00      0.00     1.00       0.0000    0.0000
+    900.00      1500.00      0.00     1.00       0.0000    0.0000
+   1000.00      1500.00      0.00     1.00       0.0000    0.0000
+   1100.00      1500.00      0.00     1.00       0.0000    0.0000
+   1200.00      1500.00      0.00     1.00       0.0000    0.0000
+   1300.00      1500.00      0.00     1.00       0.0000    0.0000
+   1400.00      1500.00      0.00     1.00       0.0000    0.0000
+   1500.00      1500.00      0.00     1.00       0.0000    0.0000
+   1750.00      1500.00      0.00     1.00       0.0000    0.0000
+   2000.00      1500.00      0.00     1.00       0.0000    0.0000
+   2500.00      1500.00      0.00     1.00       0.0000    0.0000
+   3000.00      1500.00      0.00     1.00       0.0000    0.0000
+   3500.00      1500.00      0.00     1.00       0.0000    0.0000
+   4000.00      1500.00      0.00     1.00       0.0000    0.0000
+   4500.00      1500.00      0.00     1.00       0.0000    0.0000
+   5000.00      1500.00      0.00     1.00       0.0000    0.0000
+   5500.00      1500.00      0.00     1.00       0.0000    0.0000
+
+ Reading sound speed profile from file
+
+ Number of points in x =           63
+
+ Number of points in y =           68
+
+ Number of points in z =           33
+
+
+                                 ( RMS roughness =   0.00     )
+     Bathymetry file selected
+     ACOUSTO-ELASTIC half-space
+   5500.00      1600.00      0.00     1.80       0.8000    0.0000
+
+ __________________________________________________________________________
+
+ Number of source   x-coordinates, Sx =            1
+ source   x-coordinates, Sx (km)
+   300.000    
+
+
+ __________________________________________________________________________
+
+ Number of source   y-coordinates, Sy =            1
+ source   y-coordinates, Sy (km)
+   300.000    
+
+
+ __________________________________________________________________________
+
+ Number of Source   depths, Sz =            1
+ Source   depths, Sz (m)
+   2000.00    
+
+
+ __________________________________________________________________________
+
+ Number of Receiver depths, Rz =            1
+ Receiver depths, Rz (m)
+   2000.00    
+
+
+ __________________________________________________________________________
+
+ Number of Receiver ranges, Rr =            1
+ Receiver ranges, Rr (km)
+   23.0000    
+
+
+ __________________________________________________________________________
+
+ Number of receiver bearings, theta =            1
+ receiver bearings, theta (degrees)
+   0.00000    
+
+
+ Coherent TL calculation
+ Geometric hat beams in Cartesian coordinates
+ Point source (cylindrical coordinates)
+ Rectilinear receiver grid: Receivers at Rr( : ) x Rz( : )
+ 3D calculation
+ __________________________________________________________________________
+
+ Number of beams in elevation   =          100
+ Beam take-off angles (degrees)
+  -20.0000      -19.5960      -19.1919      -18.7879      -18.3838    
+  -17.9798      -17.5758      -17.1717      -16.7677      -16.3636    
+          ... 
+   20.0000    
+
+ Number of beams in bearing   =          179
+ Beam take-off angles (degrees)
+   0.00000       2.01117       4.02235       6.03352       8.04469    
+   10.0559       12.0670       14.0782       16.0894       18.1006    
+          ... 
+   357.989    
+
+ __________________________________________________________________________
+
+
+ Step length,       deltas =   550.0     m
+
+ Maximum ray x-range, Box%x =  0.5000E+05 m
+ Maximum ray y-range, Box%y =  0.5000E+05 m
+ Maximum ray z-range, Box%z =   9500.     m
+ No beam shift in effect
+
+ *********************************
+ Using bottom-bathymetry file
+ Regular grid for a 3D run
+
+ Number of bathymetry points in x-direction         361
+   0.00000       1.74402       3.48805       5.23207       6.97610    
+   8.72012       10.4641       12.2082       13.9522       15.6962    
+   17.4402       19.1843       20.9283       22.6723       24.4163    
+   26.1604       27.9044       29.6484       31.3924       33.1365    
+   34.8805    
+          ... 
+   627.849    
+
+ Number of bathymetry points in y-direction         361
+   0.00000       1.84574       3.69149       5.53724       7.38298    
+   9.22873       11.0745       12.9202       14.7660       16.6117    
+   18.4575       20.3032       22.1489       23.9947       25.8404    
+   27.6862       29.5319       31.3777       33.2234       35.0692    
+   36.9149    
+          ... 
+   664.468    
+
+
+
+xs =   0.300E+06    0.300E+06    0.200E+04
+
+ Geometric beam, hat-shaped, Cart. coord.                                        
+ HalfWidth1  =    0.0000000000000000     
+ HalfWidth2  =    0.0000000000000000     
+ epsilonOPT1 =                (0.0000000000000000,0.0000000000000000)
+ epsilonOPT2 =                (0.0000000000000000,0.0000000000000000)
+ EpsMult     =    1.0000000000000000     
+
+Tracing azimuthal beam    1      0.00
+Tracing azimuthal beam    2      2.01
+Tracing azimuthal beam    3      4.02
+Tracing azimuthal beam    4      6.03
+Tracing azimuthal beam    5      8.04
+Tracing azimuthal beam    6     10.06
+Tracing azimuthal beam    7     12.07
+Tracing azimuthal beam    8     14.08
+Tracing azimuthal beam    9     16.09
+Tracing azimuthal beam   10     18.10
+Tracing azimuthal beam   11     20.11
+Tracing azimuthal beam   12     22.12
+Tracing azimuthal beam   13     24.13
+Tracing azimuthal beam   14     26.15
+Tracing azimuthal beam   15     28.16
+Tracing azimuthal beam   16     30.17
+Tracing azimuthal beam   17     32.18
+Tracing azimuthal beam   18     34.19
+Tracing azimuthal beam   19     36.20
+Tracing azimuthal beam   20     38.21
+Tracing azimuthal beam   21     40.22
+Tracing azimuthal beam   22     42.23
+Tracing azimuthal beam   23     44.25
+Tracing azimuthal beam   24     46.26
+Tracing azimuthal beam   25     48.27
+Tracing azimuthal beam   26     50.28
+Tracing azimuthal beam   27     52.29
+Tracing azimuthal beam   28     54.30
+Tracing azimuthal beam   29     56.31
+Tracing azimuthal beam   30     58.32
+Tracing azimuthal beam   31     60.34
+Tracing azimuthal beam   32     62.35
+Tracing azimuthal beam   33     64.36
+Tracing azimuthal beam   34     66.37
+Tracing azimuthal beam   35     68.38
+Tracing azimuthal beam   36     70.39
+Tracing azimuthal beam   37     72.40
+Tracing azimuthal beam   38     74.41
+Tracing azimuthal beam   39     76.42
+Tracing azimuthal beam   40     78.44
+Tracing azimuthal beam   41     80.45
+Tracing azimuthal beam   42     82.46
+Tracing azimuthal beam   43     84.47
+Tracing azimuthal beam   44     86.48
+Tracing azimuthal beam   45     88.49
+Tracing azimuthal beam   46     90.50
+Tracing azimuthal beam   47     92.51
+Tracing azimuthal beam   48     94.53
+Tracing azimuthal beam   49     96.54
+Tracing azimuthal beam   50     98.55
+Tracing azimuthal beam   51    100.56
+Tracing azimuthal beam   52    102.57
+Tracing azimuthal beam   53    104.58
+Tracing azimuthal beam   54    106.59
+Tracing azimuthal beam   55    108.60
+Tracing azimuthal beam   56    110.61
+Tracing azimuthal beam   57    112.63
+Tracing azimuthal beam   58    114.64
+Tracing azimuthal beam   59    116.65
+Tracing azimuthal beam   60    118.66
+Tracing azimuthal beam   61    120.67
+Tracing azimuthal beam   62    122.68
+Tracing azimuthal beam   63    124.69
+Tracing azimuthal beam   64    126.70
+Tracing azimuthal beam   65    128.72
+Tracing azimuthal beam   66    130.73
+Tracing azimuthal beam   67    132.74
+Tracing azimuthal beam   68    134.75
+Tracing azimuthal beam   69    136.76
+Tracing azimuthal beam   70    138.77
+Tracing azimuthal beam   71    140.78
+Tracing azimuthal beam   72    142.79
+Tracing azimuthal beam   73    144.80
+Tracing azimuthal beam   74    146.82
+Tracing azimuthal beam   75    148.83
+Tracing azimuthal beam   76    150.84
+Tracing azimuthal beam   77    152.85
+Tracing azimuthal beam   78    154.86
+Tracing azimuthal beam   79    156.87
+Tracing azimuthal beam   80    158.88
+Tracing azimuthal beam   81    160.89
+Tracing azimuthal beam   82    162.91
+Tracing azimuthal beam   83    164.92
+Tracing azimuthal beam   84    166.93
+Tracing azimuthal beam   85    168.94
+Tracing azimuthal beam   86    170.95
+Tracing azimuthal beam   87    172.96
+Tracing azimuthal beam   88    174.97
+Tracing azimuthal beam   89    176.98
+Tracing azimuthal beam   90    178.99
+Tracing azimuthal beam   91    181.01
+Tracing azimuthal beam   92    183.02
+Tracing azimuthal beam   93    185.03
+Tracing azimuthal beam   94    187.04
+Tracing azimuthal beam   95    189.05
+Tracing azimuthal beam   96    191.06
+Tracing azimuthal beam   97    193.07
+Tracing azimuthal beam   98    195.08
+Tracing azimuthal beam   99    197.09
+Tracing azimuthal beam  100    199.11
+Tracing azimuthal beam  101    201.12
+Tracing azimuthal beam  102    203.13
+Tracing azimuthal beam  103    205.14
+Tracing azimuthal beam  104    207.15
+Tracing azimuthal beam  105    209.16
+Tracing azimuthal beam  106    211.17
+Tracing azimuthal beam  107    213.18
+Tracing azimuthal beam  108    215.20
+Tracing azimuthal beam  109    217.21
+Tracing azimuthal beam  110    219.22
+Tracing azimuthal beam  111    221.23
+Tracing azimuthal beam  112    223.24
+Tracing azimuthal beam  113    225.25
+Tracing azimuthal beam  114    227.26
+Tracing azimuthal beam  115    229.27
+Tracing azimuthal beam  116    231.28
+Tracing azimuthal beam  117    233.30
+Tracing azimuthal beam  118    235.31
+Tracing azimuthal beam  119    237.32
+Tracing azimuthal beam  120    239.33
+Tracing azimuthal beam  121    241.34
+Tracing azimuthal beam  122    243.35
+Tracing azimuthal beam  123    245.36
+Tracing azimuthal beam  124    247.37
+Tracing azimuthal beam  125    249.39
+Tracing azimuthal beam  126    251.40
+Tracing azimuthal beam  127    253.41
+Tracing azimuthal beam  128    255.42
+Tracing azimuthal beam  129    257.43
+Tracing azimuthal beam  130    259.44
+Tracing azimuthal beam  131    261.45
+Tracing azimuthal beam  132    263.46
+Tracing azimuthal beam  133    265.47
+Tracing azimuthal beam  134    267.49
+Tracing azimuthal beam  135    269.50
+Tracing azimuthal beam  136    271.51
+Tracing azimuthal beam  137    273.52
+Tracing azimuthal beam  138    275.53
+Tracing azimuthal beam  139    277.54
+Tracing azimuthal beam  140    279.55
+Tracing azimuthal beam  141    281.56
+Tracing azimuthal beam  142    283.58
+Tracing azimuthal beam  143    285.59
+Tracing azimuthal beam  144    287.60
+Tracing azimuthal beam  145    289.61
+Tracing azimuthal beam  146    291.62
+Tracing azimuthal beam  147    293.63
+Tracing azimuthal beam  148    295.64
+Tracing azimuthal beam  149    297.65
+Tracing azimuthal beam  150    299.66
+Tracing azimuthal beam  151    301.68
+Tracing azimuthal beam  152    303.69
+Tracing azimuthal beam  153    305.70
+Tracing azimuthal beam  154    307.71
+Tracing azimuthal beam  155    309.72
+Tracing azimuthal beam  156    311.73
+Tracing azimuthal beam  157    313.74
+Tracing azimuthal beam  158    315.75
+Tracing azimuthal beam  159    317.77
+Tracing azimuthal beam  160    319.78
+Tracing azimuthal beam  161    321.79
+Tracing azimuthal beam  162    323.80
+Tracing azimuthal beam  163    325.81
+Tracing azimuthal beam  164    327.82
+Tracing azimuthal beam  165    329.83
+Tracing azimuthal beam  166    331.84
+Tracing azimuthal beam  167    333.85
+Tracing azimuthal beam  168    335.87
+Tracing azimuthal beam  169    337.88
+Tracing azimuthal beam  170    339.89
+Tracing azimuthal beam  171    341.90
+Tracing azimuthal beam  172    343.91
+Tracing azimuthal beam  173    345.92
+Tracing azimuthal beam  174    347.93
+Tracing azimuthal beam  175    349.94
+Tracing azimuthal beam  176    351.96
+Tracing azimuthal beam  177    353.97
+Tracing azimuthal beam  178    355.98
+Tracing azimuthal beam  179    357.99
+
+ CPU Time =        3.57    s

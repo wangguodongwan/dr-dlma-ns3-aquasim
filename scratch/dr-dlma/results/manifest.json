@@ -1,0 +1,12 @@
+{
+  "fingerprint": "2083ff16fb8ff42a6a681073916946a23dfbc4f15134b7a79432b22538ba8811",
+  "jobs": 150,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "slots": 50000,
+  "panels": 50,
+  "window": 2000
+}

@@ -1,0 +1,207 @@
+{
+  "scenario": "fig5b",
+  "used": 0,
+  "aloha_q": 0.3,
+  "delay_group": 1,
+  "channel_mode": "dual",
+  "slots": 50000,
+  "seed": 44,
+  "no_trace": true,
+  "range_m": 22000,
+  "version": "2083ff16fb8ff42a6a681073916946a23dfbc4f15134b7a79432b22538ba8811",
+  "delays": [
+    5,
+    8
+  ],
+  "topology": [
+    {
+      "role": "dr",
+      "xyz": [
+        7500,
+        0,
+        0
+      ],
+      "active": true,
+      "frame_len": 10,
+      "x_slots": 0,
+      "offset": 0,
+      "slot_mask": 0,
+      "q": 0.1
+    },
+    {
+      "role": "aloha",
+      "xyz": [
+        -12000,
+        0,
+        0
+      ],
+      "active": true,
+      "frame_len": 10,
+      "x_slots": 0,
+      "offset": 0,
+      "slot_mask": 0,
+      "q": 0.3
+    }
+  ],
+  "node_stats": [
+    {
+      "id": 0,
+      "role": "ap",
+      "tx": 33501,
+      "rx": 33501,
+      "energy_j": 135309.16384999824,
+      "sinr_db": 22.641882302032304,
+      "delay_s": null,
+      "throughput": null
+    },
+    {
+      "id": 1,
+      "role": "dr",
+      "tx": 46412,
+      "rx": 33498,
+      "energy_j": 186677.6215000174,
+      "sinr_db": 22.854000000012306,
+      "delay_s": 5.0,
+      "throughput": 0.652
+    },
+    {
+      "id": 2,
+      "role": "aloha",
+      "tx": 15033,
+      "rx": 33496,
+      "energy_j": 61174.13439996523,
+      "sinr_db": 16.16899999999524,
+      "delay_s": 8.0,
+      "throughput": 0.0245
+    }
+  ],
+  "name": "fig5b_x0_q0.3_dual_s44_n50000_compact",
+  "window": 2000,
+  "theory": 0.7,
+  "pre_roll": 8,
+  "lag": 10,
+  "throughput": {
+    "dr": 0.652,
+    "tdma": 0.0,
+    "aloha": 0.0245,
+    "total": 0.6765
+  },
+  "all_slots": {
+    "dr": 0.64876,
+    "tdma": 0.0,
+    "aloha": 0.02126,
+    "total": 0.67002
+  },
+  "last_10000": {
+    "dr": 0.6591,
+    "tdma": 0.0,
+    "aloha": 0.0183,
+    "total": 0.6774
+  },
+  "updates": 9798,
+  "events": [
+    {
+      "slot": 3998,
+      "event": "pause",
+      "average": 0.6705,
+      "epsilon": 0.001,
+      "updates": 3798
+    },
+    {
+      "slot": 13408,
+      "event": "resume",
+      "average": 0.6365,
+      "epsilon": 0.1,
+      "updates": 3798
+    },
+    {
+      "slot": 15408,
+      "event": "pause",
+      "average": 0.6525,
+      "epsilon": 0.001,
+      "updates": 5798
+    },
+    {
+      "slot": 18461,
+      "event": "resume",
+      "average": 0.6855,
+      "epsilon": 0.1,
+      "updates": 5798
+    },
+    {
+      "slot": 20461,
+      "event": "pause",
+      "average": 0.663,
+      "epsilon": 0.001,
+      "updates": 7798
+    },
+    {
+      "slot": 21729,
+      "event": "resume",
+      "average": 0.6965,
+      "epsilon": 0.1,
+      "updates": 7798
+    },
+    {
+      "slot": 23729,
+      "event": "pause",
+      "average": 0.6765,
+      "epsilon": 0.001,
+      "updates": 9798
+    }
+  ],
+  "loss": 0.10846433788537979,
+  "config": {
+    "history": 30,
+    "width": 64,
+    "gamma": 0.95,
+    "batch": 32,
+    "capacity": 500,
+    "target": 200,
+    "warmup": 201,
+    "eps_start": 0.1,
+    "eps_min": 0.001,
+    "decay": 0.996,
+    "lr": 0.01,
+    "rms_alpha": 0.9,
+    "rms_eps": 1e-07,
+    "window": 2000,
+    "threshold": 0.05,
+    "retrain_eps": 0.1,
+    "input_size": 60,
+    "hidden_layers": 6,
+    "residual_blocks": 2,
+    "activation": "relu",
+    "init": "xavier_normal",
+    "optimizer": "RMSprop",
+    "actions": 2
+  },
+  "roles": [
+    "dr",
+    "aloha"
+  ],
+  "dr_blocked_aligned": 0,
+  "ap_mean_sinr_db": 22.64188230202083,
+  "dr_mean_sinr_db": 22.853999999999992,
+  "seconds": 50.0203158180002,
+  "physics": {
+    "phy_tx": 94946,
+    "phy_rx": 100495,
+    "collisions": 27938,
+    "ap_collisions": 27938,
+    "sinr_drops": 0,
+    "ap_sinr_drops": 0,
+    "data_tx": 61445,
+    "ap_data_rx": 33501,
+    "ack_tx": 33501,
+    "ack_rx": 66994,
+    "energy_j": 383160.9197499809,
+    "ap_overlap_slots": 13969,
+    "collision_rate": 0.21752976259995485,
+    "ap_collision_rate": 0.45472745324630937
+  },
+  "torch_version": "2.5.1+cpu",
+  "numpy_version": "1.26.4",
+  "trace_sha256": null,
+  "policy_sha256": "c7ad00c4e328b850f04daccfb1e364396dc6fed0456172b14945240d16e8df40"
+}

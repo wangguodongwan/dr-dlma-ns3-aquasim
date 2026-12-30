@@ -1,0 +1,303 @@
+{
+  "scenario": "fig5c",
+  "used": 2,
+  "aloha_q": 0.3,
+  "delay_group": 1,
+  "channel_mode": "dual",
+  "slots": 50000,
+  "seed": 43,
+  "no_trace": true,
+  "range_m": 22000,
+  "version": "2083ff16fb8ff42a6a681073916946a23dfbc4f15134b7a79432b22538ba8811",
+  "delays": [
+    5,
+    8,
+    6
+  ],
+  "topology": [
+    {
+      "role": "dr",
+      "xyz": [
+        7500,
+        0,
+        0
+      ],
+      "active": true,
+      "frame_len": 10,
+      "x_slots": 0,
+      "offset": 0,
+      "slot_mask": 0,
+      "q": 0.1
+    },
+    {
+      "role": "tdma",
+      "xyz": [
+        -12000,
+        0,
+        0
+      ],
+      "active": true,
+      "frame_len": 10,
+      "x_slots": 2,
+      "offset": 6,
+      "slot_mask": 0,
+      "q": 0.1
+    },
+    {
+      "role": "aloha",
+      "xyz": [
+        9000,
+        0,
+        0
+      ],
+      "active": true,
+      "frame_len": 10,
+      "x_slots": 0,
+      "offset": 0,
+      "slot_mask": 0,
+      "q": 0.3
+    }
+  ],
+  "node_stats": [
+    {
+      "id": 0,
+      "role": "ap",
+      "tx": 27434,
+      "rx": 27434,
+      "energy_j": 110996.89909999109,
+      "sinr_db": 22.12038674637415,
+      "delay_s": null,
+      "throughput": null
+    },
+    {
+      "id": 1,
+      "role": "dr",
+      "tx": 39745,
+      "rx": 27432,
+      "energy_j": 159894.91120000646,
+      "sinr_db": 22.854000000003907,
+      "delay_s": 5.0,
+      "throughput": 0.448
+    },
+    {
+      "id": 2,
+      "role": "tdma",
+      "tx": 10000,
+      "rx": 27430,
+      "energy_j": 40926.77049999543,
+      "sinr_db": 16.16899999999542,
+      "delay_s": 8.0,
+      "throughput": 0.0405
+    },
+    {
+      "id": 3,
+      "role": "aloha",
+      "tx": 15019,
+      "rx": 27431,
+      "energy_j": 61000.78224997657,
+      "sinr_db": 20.457999999994406,
+      "delay_s": 6.0,
+      "throughput": 0.04
+    }
+  ],
+  "name": "fig5c_x2_q0.3_dual_s43_n50000_compact",
+  "window": 2000,
+  "theory": 0.7,
+  "pre_roll": 8,
+  "lag": 10,
+  "throughput": {
+    "dr": 0.448,
+    "tdma": 0.0405,
+    "aloha": 0.04,
+    "total": 0.5285
+  },
+  "all_slots": {
+    "dr": 0.46138,
+    "tdma": 0.04508,
+    "aloha": 0.04222,
+    "total": 0.54868
+  },
+  "last_10000": {
+    "dr": 0.456,
+    "tdma": 0.0423,
+    "aloha": 0.0427,
+    "total": 0.541
+  },
+  "updates": 19810,
+  "events": [
+    {
+      "slot": 3998,
+      "event": "pause",
+      "average": 0.5005,
+      "epsilon": 0.001,
+      "updates": 3798
+    },
+    {
+      "slot": 5357,
+      "event": "resume",
+      "average": 0.526,
+      "epsilon": 0.1,
+      "updates": 3798
+    },
+    {
+      "slot": 7357,
+      "event": "pause",
+      "average": 0.5085,
+      "epsilon": 0.001,
+      "updates": 5798
+    },
+    {
+      "slot": 10205,
+      "event": "resume",
+      "average": 0.534,
+      "epsilon": 0.1,
+      "updates": 5798
+    },
+    {
+      "slot": 12205,
+      "event": "pause",
+      "average": 0.5455,
+      "epsilon": 0.001,
+      "updates": 7798
+    },
+    {
+      "slot": 13747,
+      "event": "resume",
+      "average": 0.573,
+      "epsilon": 0.1,
+      "updates": 7798
+    },
+    {
+      "slot": 15747,
+      "event": "pause",
+      "average": 0.576,
+      "epsilon": 0.001,
+      "updates": 9798
+    },
+    {
+      "slot": 19475,
+      "event": "resume",
+      "average": 0.547,
+      "epsilon": 0.1,
+      "updates": 9798
+    },
+    {
+      "slot": 21487,
+      "event": "pause",
+      "average": 0.574,
+      "epsilon": 0.001,
+      "updates": 11810
+    },
+    {
+      "slot": 27356,
+      "event": "resume",
+      "average": 0.545,
+      "epsilon": 0.1,
+      "updates": 11810
+    },
+    {
+      "slot": 29356,
+      "event": "pause",
+      "average": 0.555,
+      "epsilon": 0.001,
+      "updates": 13810
+    },
+    {
+      "slot": 32540,
+      "event": "resume",
+      "average": 0.583,
+      "epsilon": 0.1,
+      "updates": 13810
+    },
+    {
+      "slot": 34540,
+      "event": "pause",
+      "average": 0.555,
+      "epsilon": 0.001,
+      "updates": 15810
+    },
+    {
+      "slot": 36350,
+      "event": "resume",
+      "average": 0.583,
+      "epsilon": 0.1,
+      "updates": 15810
+    },
+    {
+      "slot": 38350,
+      "event": "pause",
+      "average": 0.566,
+      "epsilon": 0.001,
+      "updates": 17810
+    },
+    {
+      "slot": 40711,
+      "event": "resume",
+      "average": 0.5375,
+      "epsilon": 0.1,
+      "updates": 17810
+    },
+    {
+      "slot": 42711,
+      "event": "pause",
+      "average": 0.5425,
+      "epsilon": 0.001,
+      "updates": 19810
+    }
+  ],
+  "loss": 0.13107232749462128,
+  "config": {
+    "history": 30,
+    "width": 64,
+    "gamma": 0.95,
+    "batch": 32,
+    "capacity": 500,
+    "target": 200,
+    "warmup": 201,
+    "eps_start": 0.1,
+    "eps_min": 0.001,
+    "decay": 0.996,
+    "lr": 0.01,
+    "rms_alpha": 0.9,
+    "rms_eps": 1e-07,
+    "window": 2000,
+    "threshold": 0.05,
+    "retrain_eps": 0.1,
+    "input_size": 60,
+    "hidden_layers": 6,
+    "residual_blocks": 2,
+    "activation": "relu",
+    "init": "xavier_normal",
+    "optimizer": "RMSprop",
+    "actions": 2
+  },
+  "roles": [
+    "dr",
+    "tdma",
+    "aloha"
+  ],
+  "dr_blocked_aligned": 0,
+  "ap_mean_sinr_db": 22.12038674637311,
+  "dr_mean_sinr_db": 22.853999999999996,
+  "seconds": 89.06839514300009,
+  "physics": {
+    "phy_tx": 92198,
+    "phy_rx": 109727,
+    "collisions": 37325,
+    "ap_collisions": 37325,
+    "sinr_drops": 0,
+    "ap_sinr_drops": 0,
+    "data_tx": 64764,
+    "ap_data_rx": 27434,
+    "ack_tx": 27434,
+    "ack_rx": 82293,
+    "energy_j": 372819.36304996954,
+    "ap_overlap_slots": 17623,
+    "collision_rate": 0.2538217773304681,
+    "ap_collision_rate": 0.5763677635541006
+  },
+  "torch_version": "2.5.1+cpu",
+  "numpy_version": "1.26.4",
+  "trace_sha256": null,
+  "policy_sha256": "2512e22ec9213bf253afa5cfc45ac2b5b3227d70e1d20afd8e7fe0f060a0e466"
+}

@@ -1,0 +1,29 @@
+# Build artifacts & local Python dependencies
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.so
+
+# Runtime logs & large intermediate checkpoints / traces
+*.log
+*.pt
+trace.csv
+
+# Quick smoke outputs & bulky per-seed sweep caches (keep final summaries & PNGs)
+results/quick/
+results/final_quick/
+# Publish only the verified Fig. 5–10 snapshots. Keep future runs local.
+results/sweep/*
+!results/sweep/2083ff16fb8f/
+results/sweep/2083ff16fb8f/*/*
+!results/sweep/2083ff16fb8f/*/summary.json
+!results/sweep/2083ff16fb8f/*/policy.pt
+results/final/*/
+!results/final/47035c8497a6/
+results/final/47035c8497a6/*/*
+!results/final/47035c8497a6/*/summary.json
+!results/final/47035c8497a6/*/policy.pt
+results/fig5a_*/
+results/fig5b_*/
+results/fig5c_*/

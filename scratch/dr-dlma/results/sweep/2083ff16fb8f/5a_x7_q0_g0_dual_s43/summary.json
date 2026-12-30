@@ -1,0 +1,193 @@
+{
+  "scenario": "fig5a",
+  "used": 7,
+  "aloha_q": 0.0,
+  "delay_group": 1,
+  "channel_mode": "dual",
+  "slots": 50000,
+  "seed": 43,
+  "no_trace": true,
+  "range_m": 22000,
+  "version": "2083ff16fb8ff42a6a681073916946a23dfbc4f15134b7a79432b22538ba8811",
+  "delays": [
+    5,
+    8
+  ],
+  "topology": [
+    {
+      "role": "dr",
+      "xyz": [
+        7500,
+        0,
+        0
+      ],
+      "active": true,
+      "frame_len": 10,
+      "x_slots": 0,
+      "offset": 0,
+      "slot_mask": 0,
+      "q": 0.1
+    },
+    {
+      "role": "tdma",
+      "xyz": [
+        -12000,
+        0,
+        0
+      ],
+      "active": true,
+      "frame_len": 10,
+      "x_slots": 7,
+      "offset": 1,
+      "slot_mask": 0,
+      "q": 0.1
+    }
+  ],
+  "node_stats": [
+    {
+      "id": 0,
+      "role": "ap",
+      "tx": 49353,
+      "rx": 49353,
+      "energy_j": 198753.5478499766,
+      "sinr_db": 18.157175592164357,
+      "delay_s": null,
+      "throughput": null
+    },
+    {
+      "id": 1,
+      "role": "dr",
+      "tx": 15004,
+      "rx": 49348,
+      "energy_j": 61364.88219993674,
+      "sinr_db": 22.854000000024506,
+      "delay_s": 5.0,
+      "throughput": 0.3
+    },
+    {
+      "id": 2,
+      "role": "tdma",
+      "tx": 35000,
+      "rx": 49345,
+      "energy_j": 141340.82575001416,
+      "sinr_db": 16.168999999994973,
+      "delay_s": 8.0,
+      "throughput": 0.6995
+    }
+  ],
+  "name": "fig5a_x7_q0_dual_s43_n50000_compact",
+  "window": 2000,
+  "theory": 1.0,
+  "pre_roll": 8,
+  "lag": 10,
+  "throughput": {
+    "dr": 0.3,
+    "tdma": 0.6995,
+    "aloha": 0.0,
+    "total": 0.9995
+  },
+  "all_slots": {
+    "dr": 0.29356,
+    "tdma": 0.6935,
+    "aloha": 0.0,
+    "total": 0.98706
+  },
+  "last_10000": {
+    "dr": 0.3,
+    "tdma": 0.6992,
+    "aloha": 0.0,
+    "total": 0.9992
+  },
+  "updates": 8072,
+  "events": [
+    {
+      "slot": 3998,
+      "event": "pause",
+      "average": 0.9815,
+      "epsilon": 0.001,
+      "updates": 3798
+    },
+    {
+      "slot": 4209,
+      "event": "resume",
+      "average": 0.932,
+      "epsilon": 0.1,
+      "updates": 3798
+    },
+    {
+      "slot": 6345,
+      "event": "pause",
+      "average": 0.86,
+      "epsilon": 0.001,
+      "updates": 5934
+    },
+    {
+      "slot": 7467,
+      "event": "resume",
+      "average": 0.903,
+      "epsilon": 0.1,
+      "updates": 5934
+    },
+    {
+      "slot": 9605,
+      "event": "pause",
+      "average": 0.986,
+      "epsilon": 0.001,
+      "updates": 8072
+    }
+  ],
+  "loss": 0.020398307591676712,
+  "config": {
+    "history": 30,
+    "width": 64,
+    "gamma": 0.95,
+    "batch": 32,
+    "capacity": 500,
+    "target": 200,
+    "warmup": 201,
+    "eps_start": 0.1,
+    "eps_min": 0.001,
+    "decay": 0.996,
+    "lr": 0.01,
+    "rms_alpha": 0.9,
+    "rms_eps": 1e-07,
+    "window": 2000,
+    "threshold": 0.05,
+    "retrain_eps": 0.1,
+    "input_size": 60,
+    "hidden_layers": 6,
+    "residual_blocks": 2,
+    "activation": "relu",
+    "init": "xavier_normal",
+    "optimizer": "RMSprop",
+    "actions": 2
+  },
+  "roles": [
+    "dr",
+    "tdma"
+  ],
+  "dr_blocked_aligned": 0,
+  "ap_mean_sinr_db": 18.157175592162584,
+  "dr_mean_sinr_db": 22.853999999999992,
+  "seconds": 38.213775101000465,
+  "physics": {
+    "phy_tx": 99357,
+    "phy_rx": 148046,
+    "collisions": 650,
+    "ap_collisions": 650,
+    "sinr_drops": 0,
+    "ap_sinr_drops": 0,
+    "data_tx": 50004,
+    "ap_data_rx": 49353,
+    "ack_tx": 49353,
+    "ack_rx": 98693,
+    "energy_j": 401459.2557999275,
+    "ap_overlap_slots": 325,
+    "collision_rate": 0.004371334803895195,
+    "ap_collision_rate": 0.012999220046797192
+  },
+  "torch_version": "2.5.1+cpu",
+  "numpy_version": "1.26.4",
+  "trace_sha256": null,
+  "policy_sha256": "fa6c822d88fb95eaee3c1321eaed8ea737be5931e0d49fd26b1a9de77fa428c8"
+}
